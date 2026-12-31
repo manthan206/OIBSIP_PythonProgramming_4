@@ -56,7 +56,6 @@ WeatherApp/
 │
 ├── weather_cli.py       # Beginner CLI application
 ├── gui.py               # Advanced Tkinter application
-├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation
 ```
 
